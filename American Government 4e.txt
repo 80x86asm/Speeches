@@ -1,3 +1,24 @@
+Figure 1.1 In the United States, the right to vote is an important feature of the nation’s system of government, and over the years many people have fought and sacrificed to obtain it. Today, many people ignore this important means of civic engagement, while others are prevented from taking part. For example, in the November, 2024 U.S. election, only 64 percent of the voting-eligible population registered to vote, and 84 percent of those registered voters participated. (credit: modification of work by the National Archives and Records Administration)
+
+翻译如下:
+图 1.1 在美国，投票权是该国政府体制的一项重要特征。多年来，许多人为争取这一权利进行了斗争甚至付出了牺牲。如今，许多人忽视了这一重要的公民参与途径，而另一些人则被剥夺了参与的机会（或：受阻而无法参与）。例如，在2024年11月的美国大选中，仅有64%的适龄合格选民登记了投票，而在这些登记选民中，实际参与投票的比例为84%。（图片来源：美国国家档案和记录管理局作品的修改版）
+
+
+词汇解析:
+right to vote：投票权，选举权
+feature：特征，重要组成部分
+fight and sacrifice：奋斗并作出牺牲
+obtain：获得
+ignore：忽视
+means of civic engagement：公民参与公共事务的方式
+prevented from taking part：被阻止或无法参与
+voting-eligible population：具有投票资格的人口
+registered to vote：登记成为选民
+participated：参与（投票）
+credit：图片来源说明
+
+
+-----
 Since its founding, the United States has relied on citizen participation to govern at the local, state, and national levels. This civic engagement ensures that representative democracy will continue to flourish and that people will continue to influence government. The right of citizens to participate in government is an important feature of democracy, and over the centuries many have fought to acquire and defend this right. During the American Revolution (1775–1783), British colonists fought for the right to govern themselves. In the early nineteenth century, agitated citizens called for the removal of property requirements for voting so poor White men could participate in government just as wealthy men could. Throughout the late nineteenth and twentieth centuries, women, African Americans, Native Americans, and many other groups fought for the right to vote and hold office.
 
 翻译如下：
@@ -7,7 +28,7 @@ Since its founding, the United States has relied on citizen participation to gov
 在美国独立战争（1775—1783年）期间，英国殖民地居民为了争取自治权而进行了斗争。十九世纪初，积极行动的公民要求取消投票资格中的财产限制，使贫穷的白人男子能够像富有的男子一样参与政府事务。
 在十九世纪末至二十世纪期间，妇女、非裔美国人、美洲原住民以及许多其他群体为争取选举权和担任公职的权利而不断奋斗。
 
-重点词汇
+重点词汇:
 founding：建立，建国
 citizen participation：公民参与
 civic engagement：公民参与（公共事务）
@@ -30,7 +51,7 @@ The poster shown above (Figure 1.1), created during World War II, depicts voting
 但是，政府究竟如何为人民服务？世界上存在哪些不同形式的政府？它们之间有何区别？公民如何才能最好地参与并投入到治理国家这一至关重要的过程中？
 本章旨在回答这些问题。
 
-词汇解析
+词汇解析:
 depict：描绘，表现
 political engagement：政治参与
 ensure：确保
@@ -40,3 +61,44 @@ forms of government：政府形式、政体
 engage with：参与，投入
 governing the nation：治理国家
 seek to：力图，旨在
+
+
+-----
+Government affects all aspects of people’s lives. What we eat, where we go to school, what kind of education we receive, how our tax money is spent, and what we do in our free time are all affected by government. Americans are often unaware of the pervasiveness of government in their everyday lives, and many are unsure precisely what it does. Here we will look at what government is, what it does, and how the government of the United States differs from other kinds of governments.
+
+翻译如下：
+
+政府影响着人们生活的方方面面。我们吃什么、在哪里上学、接受什么样的教育、我们的税款如何被使用，以及我们在闲暇时间从事什么活动，这些都受到政府的影响。美国人往往没有意识到政府在日常生活中的广泛存在，而且许多人并不完全清楚政府究竟在做些什么。在这里，我们将探讨什么是政府、政府的职能是什么，以及美国政府与其他类型政府有何不同。
+
+词汇说明:
+Government affects all aspects of people's lives. → 政府影响人们生活的各个方面。
+pervasiveness → 普遍存在、无处不在的影响力。
+everyday lives → 日常生活。
+unsure precisely what it does → 不确定政府具体做什么。
+differs from → 与……不同。
+
+-----
+DEFINING GOVERNMENT
+The term government describes the means by which a society organizes itself and how it allocates authority in order to accomplish collective goals and provide benefits that the society as a whole needs. Among the goals that governments around the world seek to accomplish are economic prosperity, secure national borders, and the safety and well-being of citizens. Governments also provide benefits for their citizens. The type of benefits provided differ according to the country and their specific type of governmental system, but governments commonly provide such things as education, health care, and an infrastructure for transportation. The term politics refers to the process of gaining and exercising control within a government for the purpose of setting and achieving particular goals, especially those related to the division of resources within a nation.
+
+翻译如下：
+
+政府的定义（Defining Government）
+“政府”（government）一词描述的是一个社会组织自身的方式，以及它如何分配权力，以实现集体目标并提供整个社会所需的公共利益。
+世界各国政府努力实现的目标包括：经济繁荣、国家边界安全以及公民的安全与福祉。
+政府还会为其公民提供各种公共服务和福利。不同国家提供的福利和服务因其国家特点及具体的政府制度而有所不同，但政府通常会提供诸如教育、医疗保健以及交通基础设施等公共产品和服务。
+“政治”（politics）一词则指在政府内部获取和行使控制权的过程，其目的是制定并实现特定目标，尤其是那些与国家资源分配相关的目标。
+
+词汇解析:
+government	政府	管理社会、制定和执行公共政策的机构与体系
+society	社会	由个人和群体组成的整体
+allocate authority	分配权力	决定谁拥有决策权和管理权
+collective goals	集体目标	整个社会共同追求的目标
+economic prosperity	经济繁荣	经济增长和居民生活水平提高
+national borders	国家边界	国家的领土范围
+well-being	福祉	生活质量、健康和幸福状态
+governmental system	政府制度	国家组织和运作政府的方式
+infrastructure	基础设施	道路、桥梁、铁路、机场等公共设施
+politics	政治	围绕权力和资源分配的活动与过程
+exercising control	行使控制权	运用政治权力影响决策
+division of resources	资源分配	决定社会财富和公共资源如何分配
