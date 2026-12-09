@@ -1,7 +1,8 @@
 Figure 1.1 In the United States, the right to vote is an important feature of the nation’s system of government, and over the years many people have fought and sacrificed to obtain it. Today, many people ignore this important means of civic engagement, while others are prevented from taking part. For example, in the November, 2024 U.S. election, only 64 percent of the voting-eligible population registered to vote, and 84 percent of those registered voters participated. (credit: modification of work by the National Archives and Records Administration)
 
 翻译如下:
-图 1.1 在美国, 投票权是该国政府体制的一项重要特征. 多年来, 许多人为争取这一权利进行了斗争甚至付出了牺牲. 如今, 许多人忽视了这一重要的公民参与途径, 而另一些人则被剥夺了参与的机会(或：受阻而无法参与). 例如, 在2024年11月的美国大选中, 仅有64%的适龄合格选民登记了投票, 而在这些登记选民中, 实际参与投票的比例为84%. (图片来源：美国国家档案和记录管理局作品的修改版)
+
+图 1.1 在美国, 投票权是该国政府制度的一项重要特征, 多年来许多人为了获得这一权利而抗争和牺牲.  如今, 许多人忽视了这一重要的公民参与方式, 而另一些人则被阻止参与其中.  例如, 在 2024 年 11 月的美国大选中, 符合投票资格的人口中只有 64% 进行了选民登记, 而这些登记选民中有 84% 参与了投票.  (图片来源：修改自美国国家档案与记录管理局的作品)
 
 词汇解析:
 right to vote：投票权, 选举权
@@ -22,10 +23,7 @@ Since its founding, the United States has relied on citizen participation to gov
 
 翻译如下：
 
-自美国建国以来, 它一直依靠公民在地方、州和国家层面的参与来进行治理. 这种公民参与确保了代议制民主能够持续发展, 也使人民能够继续影响政府. 
-公民参与政府事务的权利是民主制度的重要特征, 而在过去几个世纪中, 许多人为获得和维护这一权利而奋斗. 
-在美国独立战争(1775—1783年)期间, 英国殖民地居民为了争取自治权而进行了斗争. 十九世纪初, 群情激愤的公民要求取消投票资格中的财产限制, 使贫穷的白人男子能够像富有的男子一样参与政府事务. 
-在十九世纪末至二十世纪期间, 妇女、非裔美国人、美洲原住民以及许多其他群体为争取选举权和担任公职的权利而不断奋斗. 
+自建国以来, 美国在地方、州和国家层面一直依赖公民参与来进行治理. 这种公民参与确保了代议制民主得以持续蓬勃发展, 并使民众能够继续影响政府. 公民参与政府的权利是民主的一项重要特征, 几个世纪以来, 许多人为获得和捍卫这一权利而战. 在美国独立战争(1775–1783年)期间, 英国殖民地居民为自治权而战. 十九世纪初, 愤怒的公民呼吁取消投票的财产限制, 以便贫困白人男性能够像富裕男性一样参与政府事务. 在整个十九世纪末和二十世纪, 女性、非裔美国人、美洲原住民以及许多其他群体都为争取投票权和担任公职的权利而抗争. 
 
 重点词汇:
 founding：建立, 建国
@@ -46,9 +44,7 @@ The poster shown above (Figure 1.1), created during World War II, depicts voting
 
 翻译如下：
 
-上图(图 1.1)中的海报创作于第二次世界大战期间, 将投票描绘为维护美国自由斗争中的一个重要组成部分. 投票以及其他形式政治参与的目的, 是确保政府服务于人民, 而不是让人民服务于政府. 
-但是, 政府究竟如何为人民服务？世界上存在哪些不同形式的政府？它们之间有何区别？公民如何才能最好地参与并投入到治理国家这一至关重要的过程中？
-本章旨在回答这些问题. 
+上面展示的海报(图 1.1)创作于第二次世界大战期间, 将投票描绘为维护美国自由之战的重要组成部分. 投票及其他形式政治参与的目的, 是确保政府服务于人民, 而不是恰恰相反. 但是, 政府做些什么来服务人民呢？存在哪些不同形式的政府？它们之间有何不同？公民如何才能最好地介入并参与治理国家这一关键进程？本章旨在回答这些问题. 
 
 词汇解析:
 depict：描绘, 表现
@@ -83,11 +79,7 @@ The term government describes the means by which a society organizes itself and 
 
 翻译如下：
 
-政府的定义(Defining Government)
-"政府"(government)一词描述的是一个社会组织自身的方式, 以及它如何分配权力, 以实现集体目标并提供整个社会所需的公共利益. 
-世界各国政府努力实现的目标包括：经济繁荣、国家边界安全以及公民的安全与福祉. 
-政府还会为其公民提供各种公共服务和福利. 不同国家提供的福利和服务因其国家特点及具体的政府制度而有所不同, 但政府通常会提供诸如教育、医疗保健以及交通基础设施等公共产品和服务. 
-"政治"(politics)一词则指在政府内部获取和行使控制权的过程, 其目的是制定并实现特定目标, 尤其是那些与国家资源分配相关的目标. 
+"政府"一词描述的是社会自我组织的方式, 以及它如何分配权力以实现集体目标并提供整个社会所需的福利. 世界各国政府力求实现的目标包括经济繁荣、稳固的国家边界以及公民的安全与福祉. 政府也为其公民提供福利. 所提供的福利类型因国家及其特定的政府制度类型而异, 但政府通常会提供教育、医疗保健和交通基础设施等服务. "政治"一词指的是在政府内部获取和行使控制权的过程, 其目的是设定并实现特定目标, 尤其是那些与国家内部资源分配相关的目标. 
 
 词汇解析:
 government	政府	管理社会、制定和执行公共政策的机构与体系
@@ -109,10 +101,7 @@ Sometimes governmental systems are confused with economic systems. This is becau
 
 翻译如下：
 
-有时, 人们会将政府制度与经济制度混为一谈. 这是因为某些类型的政治思想或政府组织形式, 与特定类型的经济制度密切相关, 或者是与其共同发展起来的. 
-例如, 西欧和北美的资本主义经济制度, 大致与民主共和制、自治以及自然权利等思想在同一时期发展起来. 
-在这一时期, 自由逐渐成为一个重要理念. 根据17世纪英国政治哲学家约翰·洛克的观点, 所有人都拥有对生命、自由和财产的自然权利. 
-由此进一步产生了一种观念, 即人民应当有权同意接受何种政府的统治. 到了18世纪, 在英国位于北美的殖民地, 以及后来的法国, 这一思想逐渐发展为这样一种理念：人民应当通过自己选举产生的代表来治理自己, 而不是由国王进行统治；只有那些由人民选举出来的代表, 才有权制定约束人民的法律. 
+有时, 政府制度会与经济制度相混淆. 这是因为某些类型的政治思想或政府组织与特定类型的经济制度密切相关, 或者与之共同发展. 例如, 西欧和北美的资本主义经济制度, 与关于民主共和国、自治以及自然权利的思想大致在同一时期发展起来. 在这一时期, 自由的理念成为一个重要概念. 根据十七世纪英国政治哲学家约翰·洛克的观点, 所有人都拥有生命、自由和财产的自然权利. 由此产生了人们应当自由地同意接受治理的观念. 十八世纪, 在大不列颠的北美殖民地, 以及随后的法国, 这一观念发展成为一种思想, 即人们应当通过民选代表而非国王来进行自我治理；只有由人民选出的代表才有权制定法律来治理他们. 
 
 重点词汇:
 economic system	经济制度
@@ -139,11 +128,7 @@ Similarly, Adam Smith, a Scottish philosopher who was born nineteen years after 
 
 翻译如下：
 
-同样, 苏格兰哲学家亚当·斯密出生于洛克去世十九年后. 他认为, 所有人都应当有自由以自己希望的任何方式获取财产. 
-斯密主张, 人们不应当受到政府, 商业, 工业活动的过度控制, 而应被允许按照自己的意愿开展经营活动, 并保留自己劳动所得的收益. 
-他认为, 竞争将确保商品价格保持在较低水平, 并使存在缺陷的产品被市场淘汰. 
-这样一来, 企业能够获得利润, 消费者能够满足自身需求, 而整个社会也将实现繁荣. 
-斯密在其著作《国富论》中阐述了这些思想. 这些思想构成了工业资本主义的理论基础. 《国富论》于1776年出版, 而这一年也正是《独立宣言》起草和发表的年份. 
+同样, 苏格兰哲学家亚当·斯密(出生于洛克去世十九年后)认为, 所有人都应当有自由以任何他们希望的方式获取财产. 斯密主张, 人们不应当受政府、商业和工业的控制, 而应当被允许按照自己的意愿经营, 并保留其劳动所得. 竞争将确保价格维持在低位, 且劣质商品从市场上消失. 通过这种方式, 企业将获得利润, 消费者的需求将得到满足, 整个社会也将随之繁荣. 斯密在他的著作《国富论》中探讨了这些构成工业资本主义基础的思想, 该书出版于 1776 年, 与《独立宣言》撰写于同一年. 
 
 重点词汇：
 acquire property	获得财产
@@ -157,3 +142,68 @@ prosper	繁荣、兴旺
 industrial capitalism	工业资本主义
 The Wealth of Nations	《国富论》
 Declaration of Independence	《独立宣言》
+
+
+-----
+Representative government and capitalism developed together in the United States, and many Americans tend to equate democracy, a political system in which people govern themselves, with capitalism. In theory, a democratic government promotes individualism and the freedom to act as one chooses instead of being controlled, for good or bad, by government. Capitalism, in turn, relies on individualism. At the same time, successful capitalists prefer political systems over which they can exert at least some influence in order to maintain their liberty. 
+
+翻译如下:
+
+代议制政府和资本主义在美国共同发展, 许多美国人倾向于将民主(一种由人民自我治理的政治制度)与资本主义等同起来. 从理论上讲, 民主政府提倡个人主义以及按照个人意愿行事的自由, 而不是无论好坏都受政府控制. 反过来, 资本主义也依赖于个人主义. 与此同时, 成功的资本家更倾向于选择那些他们至少能够施加一定影响的政治制度, 以维护自身的自由. 
+
+重点词汇:
+representative government	代议制政府
+capitalism	资本主义
+democracy	民主
+govern themselves	自我治理
+individualism	个人主义
+freedom to act	行动自由
+exert influence	施加影响
+maintain their liberty	维护自身自由
+句子解析
+1. 美国人为何容易把民主和资本主义联系在一起？
+
+
+-----
+Democracy and capitalism do not have to go hand in hand, however. Indeed, one might argue that a capitalist economic system might be bad for democracy in some respects. Although Smith theorized that capitalism would lead to prosperity for all, this has not necessarily been the case. Great gaps in wealth between the owners of major businesses, industries, and financial institutions and those who work for others in exchange for wages exist in many capitalist nations. In turn, great wealth may give a very small minority great influence 
+over the government—a greater influence than that held by the majority of the population, which will be discussed later. 
+
+翻译如下:
+
+然而, 民主与资本主义并不必然相伴而行. 事实上, 有人可能会认为, 资本主义经济制度在某些方面可能对民主不利. 尽管斯密在理论上提出资本主义将带来全民繁荣, 但事实未必如此. 在许多资本主义国家, 大型企业、工业和金融机构的所有者与那些为他人工作以换取工资的人之间, 存在着巨大的贫富差距. 反过来, 巨额财富可能会赋予极少数人影响政府的巨大权力——这种影响力甚至超过了大多数民众所持有的影响力, 这一点将在后文探讨. 
+
+重点词汇:
+英文	中文
+go hand in hand	齐头并进、密切相连
+in some respects	在某些方面
+theorize	提出理论、推测
+prosperity	繁荣
+wealth gap	财富差距
+owners	所有者、资本家
+financial institutions	金融机构
+wages	工资
+minority	少数群体
+influence over the government	对政府的影响力
+
+
+-----
+Socialism is an alternative economic system. In socialist societies, the means of generating wealth, such as factories, large farms, and banks, are owned by the government and not by private individuals. The government accumulates wealth and then redistributes it to citizens, primarily in the form of social programs that provide such things as free or inexpensive health care, education, and childcare. In socialist countries, the government also usually owns and controls utilities such as electricity, transportation systems like airlines and railroads, and telecommunications systems. In many socialist countries the government is an oligarchy: only members of a certain political party or ruling elite can participate in government. For example, in China, the government is run by members of the Chinese Communist Party.
+
+翻译如下:
+
+
+重点词汇
+socialism	社会主义
+alternative economic system	替代性的经济制度
+means of generating wealth	创造财富的生产资料
+factories	工厂
+large farms	大型农场
+government-owned	国有的
+redistribute	重新分配
+social programs	社会福利项目
+childcare	儿童照护、托育服务
+utilities	公用事业
+telecommunications systems	通信系统
+oligarchy	寡头统治
+ruling elite	统治精英
+political party	政党
