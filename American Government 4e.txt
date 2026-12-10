@@ -207,3 +207,115 @@ telecommunications systems	通信系统
 oligarchy	寡头统治
 ruling elite	统治精英
 political party	政党
+
+
+-----
+In the United States, the democratic government works closely together with its capitalist economic system. The interconnectedness of the two affects the way in which goods and services are distributed. The market provides many goods and services needed by Americans. For example, food, clothing, and housing are provided in ample supply by private businesses that earn a profit in return. These goods and services are known as private goods.1 People can purchase what they need in the quantity in which they need it. This, of course, is the ideal. In reality, those who live in poverty cannot always afford to buy ample food and clothing to meet their needs, or the food and clothing that they can afford to buy in abundance is of inferior quality. Also, it is often difficult to find adequate housing; housing in the most desirable neighborhoods—those that have low crime rates and good schools—is often too expensive for poor or working-class (and sometimes middle-class) people to buy or rent.
+
+翻译如下:
+
+在美国, 民主政府与其资本主义经济体系紧密合作. 两者的相互关联影响了商品和服务的分配方式. 市场提供了美国人所需要的许多商品和服务. 例如, 食品、服装和住房, 都由以赚取利润作为回报的私营企业大量提供. 此类商品和服务被称为私人商品. 人们可以根据自己的需求购买所需数量的物品. 当然, 这只是理想情况. 在现实中, 生活在贫困中的人们并不总是能负担得起充足的食品和衣物来满足他们的需求, 或者他们能大量购买的食品和衣物往往质量较差. 此外, 找到合适的住房也往往很困难; 在最理想的社区——那些是拥有犯罪率低、学校好——价格通常过于昂贵, 贫困阶层或工薪阶层(有时甚至是中产阶级)根本买不起或租不起.
+
+重点词汇:
+democratic	民主的	democracy 的形容词
+capitalist	资本主义的	与资本主义经济制度有关
+economic system	经济体系	一个国家组织经济活动的制度
+interconnectedness	相互联系、相互关联	强调两个或多个事物之间的联系
+distribute	分配、分发	distribution 的动词形式
+ample	充足的、丰富的	表示数量足够，甚至比较充裕
+private business	私营企业	非政府所有或经营的企业
+profit	利润、盈利	企业收入扣除成本后的收益
+quantity	数量	强调多少，而非质量
+poverty	贫困	poor 的名词形式
+afford	买得起、负担得起	通常与 can、cannot 连用
+abundance	大量、丰富	in abundance 表示大量地
+inferior	较差的、低劣的	inferior quality 指质量较差
+adequate	足够的、适当的	强调满足基本要求
+desirable	值得拥有的、理想的	desirable neighborhood 指理想的社区
+neighborhood	社区、街区	指人们居住的周边区域
+working-class	工人阶级的、工薪阶层的	社会经济阶层概念
+middle-class	中产阶级的	社会经济阶层概念
+
+固定词组:
+work closely together with	与……密切合作
+capitalist economic system	资本主义经济体系
+the interconnectedness of A and B	A 与 B 之间的相互联系
+affect the way in which...	影响……的方式
+goods and services	商品与服务
+in ample supply	供应充足
+private businesses	私营企业
+earn a profit	获取利润、盈利
+in return	作为回报
+be known as	被称为
+purchase what they need	购买他们所需要的东西
+in the quantity in which...	按照……所需的数量
+This, of course, is the ideal.	当然，这只是理想状态
+in reality	实际上、现实中
+live in poverty	生活在贫困之中
+afford to do something	有能力负担做某事
+meet their needs	满足他们的需求
+in abundance	大量地、丰富地
+inferior quality	较差的质量
+find adequate housing	找到合适的住房
+desirable neighborhoods	理想的社区
+low crime rates	较低的犯罪率
+working-class people	工薪阶层人士
+buy or rent	购买或租赁
+
+
+-----
+Thus, the market cannot provide everything (in enough quantity or at low enough costs) in order to meet everyone’s needs. Therefore, some goods are provided by the government. Such goods or services that are available to all without charge are called public goods. Two such public goods are national security and education. It is difficult to see how a private business could protect the United States from attack. How could it build its own armies and create plans for defense and attack? Who would pay the men and women who served? Where would the intelligence come from? Due to its ability to tax, draw upon the resources of an entire nation, and compel citizen compliance, only government is capable of protecting the nation.
+
+翻译如下:
+
+因此, 市场无法(以足够的数量或足够低的成本)提供一切商品来满足每个人的需求. 于是, 部分商品便由政府来提供. 这类所有人都可以免费获得的商品或服务被称为公共商品. 国家安全和教育就是其中两种公共物品. 很难想象一家私营企业如何保护美国免受袭击. 它如何组建自己的军队, 并制定防御和进攻计划? 谁来支付那些服役男女的薪水? 情报又从何而来? 由于它的征税、调动全国资源以及强制公民服从的能力, 只有政府才有能力保卫国家.
+
+重点词汇:
+thus	因此、于是	用于引出逻辑结论
+provide	提供、供应	provide something
+quantity	数量	强调事物的多少
+cost	成本、费用	low cost 表示低成本
+meet	满足、符合	meet someone's needs
+government	政府	govern 的名词形式
+available	可以获得的、可使用的	available to all
+charge	收费、费用	without charge 表示免费
+public	公共的、公众的	与 private（私人的）相对
+national security	国家安全	国家免受内外威胁的安全状态
+education	教育	educate 的名词形式
+attack	攻击、袭击	可作名词或动词
+army	军队、陆军	复数 armies
+defense	防御、防卫	美式拼写；英式为 defence
+intelligence	情报、情报信息	此处不是智力，而是军事或安全情报
+due to	由于、因为	后接名词或名词短语
+ability	能力	ability to do something
+tax	税收、征税	可作名词或动词
+draw upon	利用、动用	利用已有的资源或能力
+resource	资源	natural resources 等
+entire	整个的、全部的	entire nation 整个国家
+compel	强迫、迫使	语气比 make 更正式
+citizen	公民	citizen compliance 公民的遵从
+compliance	遵从、服从、依从	comply 的名词形式
+capable	有能力的、有本领的	be capable of doing something
+
+固定词组:
+thus	因此、由此
+provide something	提供某物
+in enough quantity	以足够的数量
+at low enough costs	以足够低的成本
+in order to	为了
+meet everyone's needs	满足每个人的需求
+be provided by the government	由政府提供
+be available to all	所有人都可以获得
+without charge	免费、不收费
+public goods	公共商品
+national security	国家安全
+protect somebody from attack	保护某人免受攻击
+private business	私营企业
+build its own armies	建立自己的军队
+plans for defense and attack	防御和进攻计划
+serve in the military	在军队服役
+draw upon resources	动用、利用资源
+an entire nation	整个国家
+compel somebody to do something	强迫某人做某事
+citizen compliance	公民遵从
+be capable of doing something	有能力做某事
