@@ -319,3 +319,41 @@ an entire nation	整个国家
 compel somebody to do something	强迫某人做某事
 citizen compliance	公民遵从
 be capable of doing something	有能力做某事
+
+
+-----
+Similarly, public schools provide education for all children in the United States. Children of all religions, races and ethnicities, socioeconomic classes, and levels of academic ability can attend public schools free of charge from kindergarten through the twelfth grade. It would be impossible for private schools to provide an education for all of the nation’s children. Private schools do provide some education in the United States; however, they charge tuition, and only those parents who can afford to pay their fees (or whose children gain a scholarship) can attend these institutions. Some schools charge very high tuition, the equivalent to the tuition at a private college. If private schools were the only educational institutions, most poor and working-class children and many middle-class children would be uneducated. Private schooling is a type of good called a toll good. Toll goods are available to many people, and many people can make use of them, but only if they can pay the price. They occupy a middle ground between public and private goods. All parents may send their children to public schools in the United States. They can choose to send their children to a private school, but the private school will charge them. On the other hand, public schools, which are operated by the government, provide free education so all children can attend school. Therefore, everyone in the nation benefits from the educated voters and workers produced by the public school system. Another distinction between public and private goods is that public goods are available to all, typically without additional charge.
+
+翻译如下:
+
+同样地, 公立学校为美国的所有儿童提供教育. 无论宗教信仰、种族与族裔、社会经济阶层或学业能力水平如何, 所有儿童都可以免费就读从幼儿园到十二年级的公立学校. 然而, 它们需要收取学费, 只有能够负担得起学费的父母(或者孩子获得奖学金的家庭), 才能让孩子就读这些学校. 如果私立学校是唯一的教育机构, 那么大多数贫困阶层工薪阶层的孩子，以及许多中产阶级的孩子都将无法接受教育. 私立教育是一种被称为准公共物品(toll good,  或称俱乐部物品)的商品. 准公共物品面向大众开放, 许多人都可以享用，但前提是他们必须支付得起价格. 它们处于公共物品和私人物品之间的中间地带. 在美国, 所有家长都可以送孩子去公立学校. 他们也可以选择送孩子去私立学校, 但私立学校会向他们收费. 另一方面, 由政府运营的公立学校提供免费教育, 使所有儿童都能上学. 公共物品和私人物品的另一个区别在于, 公共物品向所有人开放, 且通常不收取额外费用.
+
+重点词汇:
+public schools	公立学校
+private schools	私立学校
+religion	宗教；宗教信仰
+race	种族
+ethnicity	族裔；民族属性
+socioeconomic classes	社会经济阶层
+academic ability	学术能力；学习能力
+free of charge	免费；不收取费用
+from kindergarten through the twelfth grade	从幼儿园到十二年级
+provide an education	提供教育
+charge tuition	收取学费
+afford to do something	有能力承担某事的费用
+tuition fees	学费
+gain a scholarship	获得奖学金
+equivalent to	相当于；等同于
+working-class	工人阶级的；工薪阶层的
+educational institutions	教育机构
+private schooling	私立教育
+toll good	收费性商品
+make use of	利用；使用
+occupy a middle ground	处于中间地带
+send their children to school	送孩子上学
+on the other hand	另一方面
+be operated by	由……运营；由……管理
+benefit from	从……中受益
+educated voters	受过教育的选民
+public school system	公立学校体系
+additional charge	额外费用
