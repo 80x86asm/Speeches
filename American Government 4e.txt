@@ -357,3 +357,64 @@ benefit from	从……中受益
 educated voters	受过教育的选民
 public school system	公立学校体系
 additional charge	额外费用
+
+
+-----
+What other public goods does government provide in the United States? At the federal, state, and local level, government provides stability and security, not only in the form of a military but also in the form of police and fire departments. Government provides other valuable goods and services such as public education, public transportation, mail service, and food, housing, and health care for the poor (Figure 1.2). If a house catches on fire, the fire department does not demand payment before they put the fire out. If someone breaks into a house and tries to harm the occupants, the police will try to protect them and arrest the intruder, but the police department will not request payment for services rendered. The provision of these goods and services is funded by citizens paying into the general tax base.
+
+翻译如下:
+
+美国政府还提供哪些其他公共物品? 在联邦、州和地方各级, 政府不仅通过军队的方式，还通过警察和消防部门方式来提供稳定与安全. 此外, 政府还提供其他有用的商品与服务, 例如公共教育、公共交通、邮政服务, 以及面向贫困人口的食物、住房和医疗保健(见图1.2). 如果房屋着火, 消防部门不会在灭火前要求支付费用; 如果有人闯入民宅并企图伤害住户, 警方会尽力保护住户并逮捕入侵者, 而警察局也不会就所提供的服务收取费用. 这些商品和服务的提供, 是由公民向一般税收体系缴纳税款来提供资金.
+
+重点词汇:
+public goods	公共产品
+federal, state, and local level	联邦、州和地方层级
+stability	稳定
+security	安全
+military	军队
+police department	警察部门
+fire department	消防部门
+public education	公立教育
+public transportation	公共交通
+mail service	邮政服务
+occupants	居住者
+intruder	闯入者、入侵者
+services rendered	已提供的服务
+tax base	税基、税收来源
+
+
+-----
+Figure 1.2 A fire department ambulance rushes to the rescue in Chicago. Emergency medical services, fire departments, and police departments are all paid for by government through the tax base, and they provide their services without an additional charge. (credit: Tony Webster)
+
+翻译如下:
+
+一辆消防部门的救护车正迅速赶往芝加哥的救援现场. 紧急医疗服务、消防部门和警察部门的经费均由政府通过税收体系提供, 且在提供服务时不收取额外费用.
+
+词汇解析:
+ambulance：救护车
+rush to the rescue：迅速赶往救援
+Emergency Medical Services (EMS)：紧急医疗服务
+fire department：消防部门
+police department：警察部门
+tax base：税基、税收来源
+additional charge：额外收费
+
+
+-----
+Government also performs the important job of protecting common goods: goods that all people may use free of charge but that are of limited supply, such as fish in the sea or clean drinking water. Because everyone can use these goods, they must be protected so a few people do not take everything that is available and leave others with nothing. Some examples of common goods, private goods, public goods, and toll goods are listed below (Figure 1.3).
+
+翻译如下:
+
+政府还执行保护公共资源的重要工作：这类物品所有人都可以免费使用, 但供应量是有限的, 例如海洋中的鱼类或清洁的饮用水, 由于每个人都可以使用这些物品, 因此必须对其加以保护, 以免少数人将所有可用资源据为己有, 导致其他人一无所有. 下文列出了共有资源、私人物品、公共物品和收费物品的一些例子（见图 1.3).
+
+重点词汇:
+common goods	共有资源、公共池资源
+public goods	公共产品
+private goods	私人物品
+toll goods	收费物品、俱乐部物品
+limited supply	数量有限
+free of charge	免费使用
+drinking water	饮用水
+available	可获得的、可利用的
+protect	保护
+take everything	占有全部资源
