@@ -498,3 +498,20 @@ species：物种
 become extinct：灭绝
 ultimately：最终
 loss of jobs and income：就业和收入的损失
+
+
+-----
+Should the government regulate fishing? Is it right to interfere with people’s ability to earn money today in order to protect the access of future generations to the nation’s common goods?
+
+翻译如下:
+
+政府应该监管捕鱼业吗? 为了保护后代获取国家公共物品的权利, 干涉人们当下的赚钱能力是正确的吗?
+
+词汇解析:
+regulate fishing：监管捕鱼活动
+interfere with：干预、限制
+ability to earn money：赚钱的能力
+future generations：后代、未来世代
+access to：获得、使用某种资源的机会
+common goods：共有资源、公共池资源
+protect：保护
