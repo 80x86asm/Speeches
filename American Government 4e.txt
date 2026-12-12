@@ -418,3 +418,61 @@ drinking water	饮用水
 available	可获得的、可利用的
 protect	保护
 take everything	占有全部资源
+
+
+-----
+Figure 1.3 One can distinguish between different types of goods by considering who has access to the goods (excludable/non-excludable) and how many people can access the good at the same time (rivalrous/non-rivalrous).
+
+翻译如下:
+
+图 1.3 人们可以通过考量谁能获取这些物品(排他性/非排他性)以及同一时间有多少人可以享用该物品(竞争性/非竞争性), 来区分物品的不同类型.
+
+重点词汇:
+
+
+-----
+Fishing Regulations
+One of the many important things government does is regulate public access to common goods like natural resources. Unlike public goods, which all people may use without charge, common goods are in limited supply. If more public schools are needed, the government can build more. If more firefighters or mail carriers are needed, the government can hire them. Public lands and wildlife, however, are not goods the government can simply multiply if supply falls due to demand. Indeed, if some people take too freely from the supply of common goods, there will not be enough left for others to use.
+
+翻译如下:
+
+政府所做的众多重要工作之一, 就是规范公众对共有物品的使用, 例如自然资源. 与所有人都可以免费使用的公共物品不同, 共有物品的供应量是有限的. 如果需要更多的公立学校, 政府可以增建; 如果需要更多的消防员或邮递员, 政府可以招聘. 然而, 公共土地和野生动物并不是政府在供不应求时就能简单成倍增加的物品. 事实上, 如果部分人不受限制地索取共有物品的供应, 那么留给其他人使用的就会不足.
+
+重点词汇:
+regulate：监管、规范
+public access：公众获取权、公众使用权
+common goods：共有资源、公共池资源
+natural resources：自然资源
+limited supply：供给有限
+public schools：公立学校
+firefighters：消防员
+mail carriers：邮递员
+public lands：公共土地
+wildlife：野生动物资源
+multiply：增加、扩大数量
+supply falls due to demand：因需求增加而导致供给减少
+take too freely from：过度攫取、过度使用
+
+
+-----
+Fish are one of the many common goods in which the government currently regulates access. It does so to ensure that certain species are not fished into extinction, thus depriving future generations of an important food source and a means to make a living. This idea is known as sustainability. Environmentalists want to set strict fishing limits on a variety of species. Commercial fishers resist these limits, claiming they are unnecessary and, if enforced, would drive them out of business (Figure 1.4). Currently, fishing limits are set by a combination of scientists, politicians, local resource managers, and groups representing the interests of fishers.
+
+翻译如下:
+
+鱼类是政府目前对其获取(捕捞)进行监管的众多共有物品之一. 政府这样做是为了确保某些物种不会因过度捕捞而灭绝, 从而剥夺后代的重要食物来源和谋生手段. 这一理念被称为可持续发展. 环保主义者希望对多种鱼类设定严格的捕捞限额. 商业捕捞者则抵制这些限制, 声称这些限制毫无必要, 且一旦强制执行, 将导致他们破产(见图 1.4). 目前, 捕捞限额是由科学家、政界人士、地方资源管理人员以及代表渔民利益的团体共同制定的.
+
+重点词汇:
+common goods - 共有物品（公共池塘资源）
+extinction - 灭绝，消亡
+sustainability - 可持续发展，可持续性
+environmentalist - 环保主义者
+commercial fisher - 商业捕捞者，职业渔民
+regulate - 监管，控制，调节
+access - 获取，使用权，通道
+deprive - 剥夺，使丧失（搭配：deprive sb. of sth.）
+resist - 抵制，抗拒
+enforce - 强制执行，实施
+drive ... out of business - 使……倒闭，迫使……破产
+a means to - 做某事的手段/方法
+make a living - 谋生，维持生计
+a combination of - ……的结合，由……共同组成
