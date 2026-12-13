@@ -515,3 +515,29 @@ future generations：后代、未来世代
 access to：获得、使用某种资源的机会
 common goods：共有资源、公共池资源
 protect：保护
+
+
+-----
+Besides providing stability and goods and services for all, government also creates a structure by which goods and services can be made available to the people. In the United States, people elect representatives to city councils, state legislatures, and Congress. These bodies make laws to govern their respective jurisdictions. They also pass measures to raise money, through the imposition of taxes on such things as income, property, and sales. Local, state, and national governments also draft budgets to determine how the revenue taken in will be spent for services. On the local level, funds are allotted for education, police and fire departments, and maintenance of public parks. State governments allocate money for state colleges and universities, maintenance of state roads and bridges, and wildlife management, among other priorities. On the national level, money goes to such things as defense, Social Security, pensions for veterans, maintenance of federal courts and prisons, and management of national parks. At each level, representatives elected by the people try to secure funding for things that will benefit those who live in the areas they represent. Once money has been allocated, government agencies at each level then receive funds for the purposes mentioned above and use them to provide services to the public.
+
+翻译如下:
+
+除了为所有人提供稳定以及各种物品和服务之外, 政府还建立了一套结构, 使这些物品和服务能够惠及公众. 在美国, 人民选举代表进入市议会、州立法机构和国会. 这些机构定制法律来管理他们各自的管辖区域. 他们也可以批准通过在收入, 财产, 销售等税务实施来筹集资金. 在地方层面, 资金主要用于教育、警察和消防部门以及公共公园的维护. 除其他优先事项, 州政府还将资金分配用于州立学院和大学、州级公路和桥梁的维护, 以及野生动物管理. 在国家层面, 资金主要用于国防、社会保障、退伍军人养老金、联邦法院和监狱的维护以及国家公园的管理等方面. 在每一个层级, 由民众选举产生的代表都会努力为有益于其所代表地区的居民的项目争取资金. 一旦资金分配完毕, 各级政府机构便会收到用于上述目的的资金, 并将其用于向公众提供服务.
+
+重点词汇
+structure	制度结构、组织架构
+elect representatives	选举代表
+city councils	市议会
+state legislatures	州议会
+Congress	国会
+jurisdictions	管辖区域、辖区
+pass measures	通过法案、措施
+imposition of taxes	征税
+revenue	财政收入
+draft budgets	编制预算
+allotted	拨给、分配
+allocate money	分配资金
+Social Security	社会保障
+veterans	退伍军人
+secure funding	争取资金
+government agencies	政府机构
