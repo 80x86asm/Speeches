@@ -581,3 +581,27 @@ Western democracies	西方民主国家
 freedom of speech	言论自由
 freedom of the press	新闻自由、出版自由
 vote	投票、选举
+
+
+-----
+As noted earlier, politics is the process by which choices are made regarding how resources will be allocated and which economic and social policies government will pursue. Put more simply, politics is the process of who gets what and how. Politics involves choosing which values government will support and which it will not. If government chooses to support an ideal such as individualism, it may choose to loosen regulations on business and industry or to cut taxes so that people have more money to invest in business. If it chooses to support an ideal such as egalitarianism, which calls for equal treatment for all and the destruction of socioeconomic inequalities, it may raise taxes in order to be able to spend more on public education, public transportation, housing for the poor, and care for the elderly. If, for example, the government is more concerned with national security than with individual liberty, it may authorize the tapping of people’s phones and restrict what newspapers may publish. If liberty is more important, then government will place greater restrictions on the extent that law enforcement agencies can intrude upon citizens’ private communications. The political process and the input of citizens help determine the answer.
+
+翻译如下:
+
+如前所述, 政治是一个做出抉择的过程, 涉及资源将如何分配, 以及政府将推行何种经济和社会政策. 更简单地说, 政治就是决定"谁得到什么, 以及如何得到"的过程. 政治涉及政府将支持哪些价值观, 而不支持哪些价值观的选择. 如果政府选择支持个人主义这种理念, 它可能会放松对商业和工业的监管, 或者削减税收, 使人们拥有更多资金用于商业投资. 如如果政府选择支持呼吁人人平等对待, 并消除社会经济不平等的平等主义这种理念, 它可能会提升税收, 以便能够增加在公共教育、公共交通、贫困人口住房以及老年人照护方面的支出. 例如, 如果政府更关注国家安全而非个人自由，它可能会授权窃听民众的电话，并限制报纸能够发表的内容. 如果个人自由更为重要, 那么政府就会对执法机构侵扰公民私人通信的程度施加更严格的限制. 政治进程以及公民的意见有助于决定答案.
+
+重点词汇:
+politics	政治
+allocate resources	分配资源
+economic and social policies	经济与社会政策
+who gets what and how	谁得到什么，以及如何得到
+values	价值观
+individualism	个人主义
+egalitarianism	平等主义
+socioeconomic inequalities	社会经济不平等
+national security	国家安全
+individual liberty	个人自由
+authorize	授权
+tapping phones	电话监听
+law enforcement agencies	执法机构
+private communications	私人通信
