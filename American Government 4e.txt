@@ -541,3 +541,43 @@ Social Security	社会保障
 veterans	退伍军人
 secure funding	争取资金
 government agencies	政府机构
+
+
+-----
+Local, state, and national governments also make laws to maintain order and to ensure the efficient functioning of society, including the fair operation of the business marketplace. In the United States, for example, Congress passes laws regulating banking, and government agencies regulate such things as the amount of toxic gases that can be emitted by factories, the purity of food offered for sale, and the safety of toys and automobiles. In this way, government checks the actions of business, something that it would not do if capitalism in the United States functioned strictly in the manner that Adam Smith believed it should…almost entirely unregulated.
+
+翻译如下:
+
+地方、州和国家政府还制定法律, 以维持秩序并确保社会高效率的运作, 其中包括商业市场的公平营运. 在美国, 例如, 国会会批准监管银行业的法律, 且政府机构监管工厂允许排放的有毒气体量, 待售食物的纯度, 以及玩具和汽车的安全性等事务. 通过这种方式, 政府抑制着商业的行为, 如果美国资本主义严格按照亚当·斯密主张应该"几乎不受监管"的方式运作, 政府就不会这样做.
+
+重点词汇
+maintain order	维持秩序
+efficient functioning of society	社会的有效运转
+marketplace	市场、商业市场
+regulating banking	监管银行业
+government agencies	政府机构
+toxic gases	有毒气体
+emitted by factories	由工厂排放
+purity of food	食品纯度、安全标准
+safety of toys and automobiles	玩具和汽车的安全性
+check the actions of business	监督、制约企业行为
+unregulated	不受监管的
+
+
+-----
+Besides providing goods to citizens and maintaining public safety, most governments also provide a means for citizens to participate in government and to make their opinions known to those in power. Western democracies like the United States, Britain, France, and others protect citizens’ freedom of speech and the press. These nations, and others in the world, also allow citizens to vote. 
+
+翻译如下:
+
+除了向公民提供商品和维护公共安全之外, 大多数政府还为公民提供参与政府事务以及向当权者表达意见的途径. 美国、英国、法国, 其他等西方民主国家都保障公民的言论自由和新闻自由. 这些国家以及世界上的其他国家也允许公民进行投票.
+
+重点词汇
+provide a means	提供一种途径
+citizens	公民
+participate in government	参与政府事务、参与政治
+make their opinions known	表达自己的意见
+those in power	掌权者、执政者
+Western democracies	西方民主国家
+freedom of speech	言论自由
+freedom of the press	新闻自由、出版自由
+vote	投票、选举
