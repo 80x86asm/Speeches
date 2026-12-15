@@ -101,7 +101,7 @@ Sometimes governmental systems are confused with economic systems. This is becau
 
 翻译如下：
 
-有时, 政府制度会与经济制度相混淆. 这是因为某些类型的政治思想或政府组织与特定类型的经济制度密切相关, 或者与之共同发展. 例如, 西欧和北美的资本主义经济制度, 与关于民主共和国、自治以及自然权利的思想大致在同一时期发展起来. 在这一时期, 自由的理念成为一个重要概念. 根据十七世纪英国政治哲学家约翰·洛克的观点, 所有人都拥有生命、自由和财产的自然权利. 由此产生了人们应当自由地同意接受治理的观念. 十八世纪, 在大不列颠的北美殖民地, 以及随后的法国, 这一观念发展成为一种思想, 即人们应当通过民选代表而非国王来进行自我治理；只有由人民选出的代表才有权制定法律来治理他们. 
+有时, 政府制度会与经济制度相混淆. 这是因为某些类型的政治思想或政府组织与特定类型的经济制度密切相关, 或者与之共同发展. 例如, 西欧和北美的资本主义经济制度, 与关于民主共和国、自治以及自然权利的思想大致在同一时期发展起来. 在这一时期, 自由的理念成为一个重要概念. 根据十七世纪英国政治哲学家约翰·洛克的观点, 所有人都拥有生命、自由和财产的自然权利. 由此产生了人们应当自由地同意接受治理的观念. 十八世纪, 在大不列颠的北美殖民地, 以及随后的法国, 这一观念发展成为一种思想, 即人们应当通过民选代表而非国王来进行自我治理; 只有由人民选出的代表才有权制定法律来治理他们. 
 
 重点词汇:
 economic system	经济制度
@@ -284,7 +284,7 @@ national security	国家安全	国家免受内外威胁的安全状态
 education	教育	educate 的名词形式
 attack	攻击、袭击	可作名词或动词
 army	军队、陆军	复数 armies
-defense	防御、防卫	美式拼写；英式为 defence
+defense	防御、防卫	美式拼写; 英式为 defence
 intelligence	情报、情报信息	此处不是智力，而是军事或安全情报
 due to	由于、因为	后接名词或名词短语
 ability	能力	ability to do something
@@ -331,28 +331,28 @@ Similarly, public schools provide education for all children in the United State
 重点词汇:
 public schools	公立学校
 private schools	私立学校
-religion	宗教；宗教信仰
+religion	宗教; 宗教信仰
 race	种族
-ethnicity	族裔；民族属性
+ethnicity	族裔; 民族属性
 socioeconomic classes	社会经济阶层
-academic ability	学术能力；学习能力
-free of charge	免费；不收取费用
+academic ability	学术能力; 学习能力
+free of charge	免费; 不收取费用
 from kindergarten through the twelfth grade	从幼儿园到十二年级
 provide an education	提供教育
 charge tuition	收取学费
 afford to do something	有能力承担某事的费用
 tuition fees	学费
 gain a scholarship	获得奖学金
-equivalent to	相当于；等同于
-working-class	工人阶级的；工薪阶层的
+equivalent to	相当于; 等同于
+working-class	工人阶级的; 工薪阶层的
 educational institutions	教育机构
 private schooling	私立教育
 toll good	收费性商品
-make use of	利用；使用
+make use of	利用; 使用
 occupy a middle ground	处于中间地带
 send their children to school	送孩子上学
 on the other hand	另一方面
-be operated by	由……运营；由……管理
+be operated by	由……运营; 由……管理
 benefit from	从……中受益
 educated voters	受过教育的选民
 public school system	公立学校体系
@@ -605,3 +605,33 @@ authorize	授权
 tapping phones	电话监听
 law enforcement agencies	执法机构
 private communications	私人通信
+
+
+-----
+Civic engagement, or the participation that connects citizens to government, is a vital ingredient of politics. In the United States, citizens play an important role in influencing what policies are pursued, what values the government chooses to support, what initiatives are granted funding, and who gets to make the final decisions. Political engagement can take many forms: reading about politics, listening to news reports, discussing politics, attending (or watching televised) political debates, donating money to political campaigns, handing out flyers promoting a candidate, voting, joining protest marches, and writing letters to their elected representatives.
+
+翻译如下:
+
+公民参与, 即把公民与政府联系起来的参与, 是政治中至关重要的要素. 在美国, 公民在影响政府推行何种政策、选择支持何种价值观、向哪些计划拨款, 以及由谁来做出最终决定扮演者重要的角色. 政治参与可以采取多种形式: 阅读政治相关读物、收听新闻报道、讨论政治话题、现场参加(或通过电视观看)政治辩论、向政治竞选活动捐款、发放宣传候选人的传单、投票、参加抗议游行，以及给民选代表写信.
+
+重点单词:
+civic	公民的; 市民的
+engagement	参与; 投入; 交往
+participation	参与; 参加
+vital	至关重要的; 必不可少的
+ingredient	要素; 组成部分
+politics	政治; 政治活动
+influence	影响; 对……施加影响
+policy	政策; 方针
+pursue	推行; 追求; 贯彻
+values	价值观; 价值
+initiative	倡议; 新方案; 主动行动
+grant	授予; 给予; 批准
+funding	资金; 经费
+televised	电视播出的
+donate	捐赠; 捐款
+campaign	竞选活动; 运动
+flyer	传单; 宣传单
+candidate	候选人
+protest	抗议; 反对
+representative	代表; 议员
