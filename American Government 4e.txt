@@ -635,3 +635,30 @@ flyer	传单; 宣传单
 candidate	候选人
 protest	抗议; 反对
 representative	代表; 议员
+
+
+-----
+DIFFERENT TYPES OF GOVERNMENT
+The government of the United States can best be described as a republic, or representative democracy. A democracy is a government in which political power—influence over institutions, leaders, and policies—rests in the hands of the people. In a representative democracy, however, the citizens do not govern directly. Instead, they elect representatives to make decisions and pass laws on behalf of all the people. Thus, U.S. citizens vote for members of Congress, the president and vice president, members of state legislatures, governors, mayors, and members of town councils and school boards to act on their behalf. Most representative governments favor majority rule: the opinions of the majority of the people have more influence with government than those of the minority. If the number of elected representatives who favor a proposed law is greater than those who oppose it, the law will be enacted.
+
+翻译如下:
+
+美国政府最准确的描述是共和国, 即代议制民主. 民主是一种政治权力——即对机构、领导人和政策的影响力——掌握在人民手中的政府. 然而, 在代议制民主中, 公民并不直接参与治理. 而是选举代表来代表全体人民做出决策并制定法律. 因此, 美国公民投票选举国会议员、总统和副总统、州立法机关会议员、州长、市长，以及市市镇议会和教育委员会成员来代替他们. 大多数代议制政府奉行多数原则: 即多数人的意见对政府的影响力大于少数人的意见. 如果赞成某项提议的法律的民选代表人数多于反对者, 该法律就会颁布实施.
+
+重点词汇
+republic	共和制
+representative democracy	代议制民主
+democracy	民主制
+political power	政治权力
+institutions	政府机构
+policies	政策
+elect representatives	选举代表
+pass laws	制定法律
+Congress	国会
+state legislatures	州议会
+governors	州长
+mayors	市长
+school boards	学区委员会
+majority rule	多数原则
+minority	少数派
+enact	颁布、制定（法律)
