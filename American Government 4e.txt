@@ -662,3 +662,69 @@ school boards	学区委员会
 majority rule	多数原则
 minority	少数派
 enact	颁布、制定（法律)
+
+
+-----
+However, in representative governments like the United States, minority rights are protected: people cannot be deprived of certain rights even if an overwhelming number of people think that they should be. For example, let’s say American society decided that atheists, people who do not believe that God exists, were evil and should be imprisoned or expelled from the country. Even though atheists only account for about 7 percent of the population, they would be protected due to minority rights.4 Even though the number of Americans who believe in God far outweighs the number who do not, the minority is still protected. Because decisions are made through majority rule, making your opinions known and voting for those men and women who make decisions that affect all of us are critical and influential forms of civic engagement in a representative democracy such as the United States.
+
+翻译如下:
+
+然而, 像美国的代议制政府中, 少数群体权力是被保护的: 人们也不能被剥夺某些即使绝对大多数人认为应该被剥夺的权力. 举例来说, 假设美国社会认定无神论者(即不相信上帝存在的人)是邪恶的, 应当被监禁或驱逐出境. 尽管无神论者只占美国人口的大约 7%, 但由于少数群体权利受到保护. 即使相信上帝存在的美国人数量远远超过不相信上帝存在的人, 少数群体依然受到保护. 由于决策是通过多数决原则做出的, 在像美国这样的代议制民主中, 发表你的意见并投票选出那些制定影响我们所有人决策的男女代表, 是至关重要且具有影响力的公民参与形式.
+
+重点单词:
+representative government	代议制政府
+minority	少数; 少数群体
+minority rights	少数群体权利
+protect	保护
+deprive	剥夺; 使丧失
+certain	某些; 特定的
+overwhelming	压倒性的; 绝大多数的
+atheist	无神论者
+atheism	无神论
+evil	邪恶的; 恶的
+imprison	监禁; 关押
+expel	驱逐; 开除
+account for	占据; 占（比例）
+population	人口; 全体居民
+due to	由于; 因为
+far outweigh	远远超过; 远远多于
+critical	至关重要的; 关键的
+influential	有影响力的
+civic engagement	公民参与
+democracy	民主; 民主政体
+
+
+-----
+In a direct democracy, unlike representative democracy, people participate directly in making government decisions. For example, in ancient Athens, the most famous example of a direct democracy, all male citizens were allowed to attend meetings of the Assembly. Here they debated and voted for or against all proposed laws. Although neither the federal government nor any of the state governments function as a direct democracy—the Constitution requires the national and state governments to be representative forms of government—some elements of direct democracy do exist in the United States. While residents of the different states vote for people to represent them and to make laws in their behalf in the state legislatures and in Congress, people may still directly vote on certain issues. For example, a referendum or proposed law might be placed on the ballot for citizens to vote on directly during state or local elections instead of leaving the matter in the hands of the state legislature. At New England town meetings, all residents are allowed to debate decisions affecting the town (Figure 1.5). Such occasions provide additional opportunities for civic engagement.
+
+翻译如下:
+
+在直接民主制中, 与代议制民主不同，民众直接参与政府决策的制定. 例如, 在古雅典——最著名的直接民主实例——所有男性公民都被允许参加大会的会议. 在这里, 他们对所有提议的法律进行辩论, 并投票赞同或反对. 尽管联邦政府和各州政府都不是以直接民主的方式运作——因为宪法要求联邦政府和州政府采用代议制政府形式——但在美国, 直接民主的一些要素确实存在. 虽然不同州的居民投票选出代表并在州立法机构和国会代表他们定制法律, 但民众仍然可以在某些议题上直接投票.例如, 在州或地方选举期间, 全民公投或提议法案可能会被列入选票, 供公民直接投票，而不是将这件事交给州立法机构决定. 在新英格兰的城镇大会上, 所有居民允许讨论影响城镇的决策.(见图 1.5). 此类场合为公民参与提供了更多机会.
+
+重点单词:
+direct democracy	直接民主
+representative democracy	代议制民主
+participate	参与; 参加
+directly	直接地
+ancient	古代的; 古老的
+Athens	雅典(希腊城市)
+citizen	公民
+Assembly	公民大会; 议会
+debate	辩论; 讨论
+vote	投票; 表决
+proposed	被提议的; 拟议中的
+federal government	联邦政府
+state government	州政府
+function	运作; 发挥作用
+Constitution	宪法
+require	要求; 规定
+element	要素; 组成部分
+resident	居民
+represent	代表
+legislature	立法机关; 议会
+referendum	公民投票; 全民公决
+ballot	选票; 投票单
+issue	议题; 问题
+occasion	场合; 时机
+additional	额外的; 附加的
+opportunity	机会
