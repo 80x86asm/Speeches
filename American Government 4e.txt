@@ -222,10 +222,10 @@ capitalist	资本主义的	与资本主义经济制度有关
 economic system	经济体系	一个国家组织经济活动的制度
 interconnectedness	相互联系、相互关联	强调两个或多个事物之间的联系
 distribute	分配、分发	distribution 的动词形式
-ample	充足的、丰富的	表示数量足够，甚至比较充裕
+ample	充足的、丰富的	表示数量足够, 甚至比较充裕
 private business	私营企业	非政府所有或经营的企业
 profit	利润、盈利	企业收入扣除成本后的收益
-quantity	数量	强调多少，而非质量
+quantity	数量	强调多少, 而非质量
 poverty	贫困	poor 的名词形式
 afford	买得起、负担得起	通常与 can、cannot 连用
 abundance	大量、丰富	in abundance 表示大量地
@@ -249,7 +249,7 @@ in return	作为回报
 be known as	被称为
 purchase what they need	购买他们所需要的东西
 in the quantity in which...	按照……所需的数量
-This, of course, is the ideal.	当然，这只是理想状态
+This, of course, is the ideal.	当然, 这只是理想状态
 in reality	实际上、现实中
 live in poverty	生活在贫困之中
 afford to do something	有能力负担做某事
@@ -285,7 +285,7 @@ education	教育	educate 的名词形式
 attack	攻击、袭击	可作名词或动词
 army	军队、陆军	复数 armies
 defense	防御、防卫	美式拼写; 英式为 defence
-intelligence	情报、情报信息	此处不是智力，而是军事或安全情报
+intelligence	情报、情报信息	此处不是智力, 而是军事或安全情报
 due to	由于、因为	后接名词或名词短语
 ability	能力	ability to do something
 tax	税收、征税	可作名词或动词
@@ -326,7 +326,7 @@ Similarly, public schools provide education for all children in the United State
 
 翻译如下:
 
-同样地, 公立学校为美国的所有儿童提供教育. 无论宗教信仰、种族与族裔、社会经济阶层或学业能力水平如何, 所有儿童都可以免费就读从幼儿园到十二年级的公立学校. 然而, 它们需要收取学费, 只有能够负担得起学费的父母(或者孩子获得奖学金的家庭), 才能让孩子就读这些学校. 如果私立学校是唯一的教育机构, 那么大多数贫困阶层工薪阶层的孩子，以及许多中产阶级的孩子都将无法接受教育. 私立教育是一种被称为准公共物品(toll good,  或称俱乐部物品)的商品. 准公共物品面向大众开放, 许多人都可以享用，但前提是他们必须支付得起价格. 它们处于公共物品和私人物品之间的中间地带. 在美国, 所有家长都可以送孩子去公立学校. 他们也可以选择送孩子去私立学校, 但私立学校会向他们收费. 另一方面, 由政府运营的公立学校提供免费教育, 使所有儿童都能上学. 公共物品和私人物品的另一个区别在于, 公共物品向所有人开放, 且通常不收取额外费用.
+同样地, 公立学校为美国的所有儿童提供教育. 无论宗教信仰、种族与族裔、社会经济阶层或学业能力水平如何, 所有儿童都可以免费就读从幼儿园到十二年级的公立学校. 然而, 它们需要收取学费, 只有能够负担得起学费的父母(或者孩子获得奖学金的家庭), 才能让孩子就读这些学校. 如果私立学校是唯一的教育机构, 那么大多数贫困阶层工薪阶层的孩子, 以及许多中产阶级的孩子都将无法接受教育. 私立教育是一种被称为准公共物品(toll good,  或称俱乐部物品)的商品. 准公共物品面向大众开放, 许多人都可以享用, 但前提是他们必须支付得起价格. 它们处于公共物品和私人物品之间的中间地带. 在美国, 所有家长都可以送孩子去公立学校. 他们也可以选择送孩子去私立学校, 但私立学校会向他们收费. 另一方面, 由政府运营的公立学校提供免费教育, 使所有儿童都能上学. 公共物品和私人物品的另一个区别在于, 公共物品向所有人开放, 且通常不收取额外费用.
 
 重点词汇:
 public schools	公立学校
@@ -364,7 +364,7 @@ What other public goods does government provide in the United States? At the fed
 
 翻译如下:
 
-美国政府还提供哪些其他公共物品? 在联邦、州和地方各级, 政府不仅通过军队的方式，还通过警察和消防部门方式来提供稳定与安全. 此外, 政府还提供其他有用的商品与服务, 例如公共教育、公共交通、邮政服务, 以及面向贫困人口的食物、住房和医疗保健(见图1.2). 如果房屋着火, 消防部门不会在灭火前要求支付费用; 如果有人闯入民宅并企图伤害住户, 警方会尽力保护住户并逮捕入侵者, 而警察局也不会就所提供的服务收取费用. 这些商品和服务的提供, 是由公民向一般税收体系缴纳税款来提供资金.
+美国政府还提供哪些其他公共物品? 在联邦、州和地方各级, 政府不仅通过军队的方式, 还通过警察和消防部门方式来提供稳定与安全. 此外, 政府还提供其他有用的商品与服务, 例如公共教育、公共交通、邮政服务, 以及面向贫困人口的食物、住房和医疗保健(见图1.2). 如果房屋着火, 消防部门不会在灭火前要求支付费用; 如果有人闯入民宅并企图伤害住户, 警方会尽力保护住户并逮捕入侵者, 而警察局也不会就所提供的服务收取费用. 这些商品和服务的提供, 是由公民向一般税收体系缴纳税款来提供资金.
 
 重点词汇:
 public goods	公共产品
@@ -463,19 +463,19 @@ Fish are one of the many common goods in which the government currently regulate
 
 重点词汇:
 common goods - 共有物品（公共池塘资源）
-extinction - 灭绝，消亡
-sustainability - 可持续发展，可持续性
+extinction - 灭绝, 消亡
+sustainability - 可持续发展, 可持续性
 environmentalist - 环保主义者
-commercial fisher - 商业捕捞者，职业渔民
-regulate - 监管，控制，调节
-access - 获取，使用权，通道
-deprive - 剥夺，使丧失（搭配：deprive sb. of sth.）
-resist - 抵制，抗拒
-enforce - 强制执行，实施
-drive ... out of business - 使……倒闭，迫使……破产
+commercial fisher - 商业捕捞者, 职业渔民
+regulate - 监管, 控制, 调节
+access - 获取, 使用权, 通道
+deprive - 剥夺, 使丧失（搭配：deprive sb. of sth.）
+resist - 抵制, 抗拒
+enforce - 强制执行, 实施
+drive ... out of business - 使……倒闭, 迫使……破产
 a means to - 做某事的手段/方法
-make a living - 谋生，维持生计
-a combination of - ……的结合，由……共同组成
+make a living - 谋生, 维持生计
+a combination of - ……的结合, 由……共同组成
 
 
 -----
@@ -483,7 +483,7 @@ Figure 1.4 Fishing provides income, as well as food, for many Americans. However
 
 翻译如下:
 
-捕鱼业不仅为许多美国人提供收入来源, 也为他们提供食物. 然而，如果政府不对可捕捞鱼类的种类和数量加以限制, 鱼群数量将会减少, 某些鱼类物种甚至可能灭绝. 这最终将导致工作岗位和收入的损失, 同时也会失去一种宝贵的营养来源.
+捕鱼业不仅为许多美国人提供收入来源, 也为他们提供食物. 然而, 如果政府不对可捕捞鱼类的种类和数量加以限制, 鱼群数量将会减少, 某些鱼类物种甚至可能灭绝. 这最终将导致工作岗位和收入的损失, 同时也会失去一种宝贵的营养来源.
 
 重点词汇
 Fishing：捕鱼业、渔业
@@ -588,13 +588,13 @@ As noted earlier, politics is the process by which choices are made regarding ho
 
 翻译如下:
 
-如前所述, 政治是一个做出抉择的过程, 涉及资源将如何分配, 以及政府将推行何种经济和社会政策. 更简单地说, 政治就是决定"谁得到什么, 以及如何得到"的过程. 政治涉及政府将支持哪些价值观, 而不支持哪些价值观的选择. 如果政府选择支持个人主义这种理念, 它可能会放松对商业和工业的监管, 或者削减税收, 使人们拥有更多资金用于商业投资. 如如果政府选择支持呼吁人人平等对待, 并消除社会经济不平等的平等主义这种理念, 它可能会提升税收, 以便能够增加在公共教育、公共交通、贫困人口住房以及老年人照护方面的支出. 例如, 如果政府更关注国家安全而非个人自由，它可能会授权窃听民众的电话，并限制报纸能够发表的内容. 如果个人自由更为重要, 那么政府就会对执法机构侵扰公民私人通信的程度施加更严格的限制. 政治进程以及公民的意见有助于决定答案.
+如前所述, 政治是一个做出抉择的过程, 涉及资源将如何分配, 以及政府将推行何种经济和社会政策. 更简单地说, 政治就是决定"谁得到什么, 以及如何得到"的过程. 政治涉及政府将支持哪些价值观, 而不支持哪些价值观的选择. 如果政府选择支持个人主义这种理念, 它可能会放松对商业和工业的监管, 或者削减税收, 使人们拥有更多资金用于商业投资. 如如果政府选择支持呼吁人人平等对待, 并消除社会经济不平等的平等主义这种理念, 它可能会提升税收, 以便能够增加在公共教育、公共交通、贫困人口住房以及老年人照护方面的支出. 例如, 如果政府更关注国家安全而非个人自由, 它可能会授权窃听民众的电话, 并限制报纸能够发表的内容. 如果个人自由更为重要, 那么政府就会对执法机构侵扰公民私人通信的程度施加更严格的限制. 政治进程以及公民的意见有助于决定答案.
 
 重点词汇:
 politics	政治
 allocate resources	分配资源
 economic and social policies	经济与社会政策
-who gets what and how	谁得到什么，以及如何得到
+who gets what and how	谁得到什么, 以及如何得到
 values	价值观
 individualism	个人主义
 egalitarianism	平等主义
@@ -612,7 +612,7 @@ Civic engagement, or the participation that connects citizens to government, is 
 
 翻译如下:
 
-公民参与, 即把公民与政府联系起来的参与, 是政治中至关重要的要素. 在美国, 公民在影响政府推行何种政策、选择支持何种价值观、向哪些计划拨款, 以及由谁来做出最终决定扮演者重要的角色. 政治参与可以采取多种形式: 阅读政治相关读物、收听新闻报道、讨论政治话题、现场参加(或通过电视观看)政治辩论、向政治竞选活动捐款、发放宣传候选人的传单、投票、参加抗议游行，以及给民选代表写信.
+公民参与, 即把公民与政府联系起来的参与, 是政治中至关重要的要素. 在美国, 公民在影响政府推行何种政策、选择支持何种价值观、向哪些计划拨款, 以及由谁来做出最终决定扮演者重要的角色. 政治参与可以采取多种形式: 阅读政治相关读物、收听新闻报道、讨论政治话题、现场参加(或通过电视观看)政治辩论、向政治竞选活动捐款、发放宣传候选人的传单、投票、参加抗议游行, 以及给民选代表写信.
 
 重点单词:
 civic	公民的; 市民的
@@ -643,7 +643,7 @@ The government of the United States can best be described as a republic, or repr
 
 翻译如下:
 
-美国政府最准确的描述是共和国, 即代议制民主. 民主是一种政治权力——即对机构、领导人和政策的影响力——掌握在人民手中的政府. 然而, 在代议制民主中, 公民并不直接参与治理. 而是选举代表来代表全体人民做出决策并制定法律. 因此, 美国公民投票选举国会议员、总统和副总统、州立法机关会议员、州长、市长，以及市市镇议会和教育委员会成员来代替他们. 大多数代议制政府奉行多数原则: 即多数人的意见对政府的影响力大于少数人的意见. 如果赞成某项提议的法律的民选代表人数多于反对者, 该法律就会颁布实施.
+美国政府最准确的描述是共和国, 即代议制民主. 民主是一种政治权力——即对机构、领导人和政策的影响力——掌握在人民手中的政府. 然而, 在代议制民主中, 公民并不直接参与治理. 而是选举代表来代表全体人民做出决策并制定法律. 因此, 美国公民投票选举国会议员、总统和副总统、州立法机关会议员、州长、市长, 以及市市镇议会和教育委员会成员来代替他们. 大多数代议制政府奉行多数原则: 即多数人的意见对政府的影响力大于少数人的意见. 如果赞成某项提议的法律的民选代表人数多于反对者, 该法律就会颁布实施.
 
 重点词汇
 republic	共和制
@@ -699,7 +699,7 @@ In a direct democracy, unlike representative democracy, people participate direc
 
 翻译如下:
 
-在直接民主制中, 与代议制民主不同，民众直接参与政府决策的制定. 例如, 在古雅典——最著名的直接民主实例——所有男性公民都被允许参加大会的会议. 在这里, 他们对所有提议的法律进行辩论, 并投票赞同或反对. 尽管联邦政府和各州政府都不是以直接民主的方式运作——因为宪法要求联邦政府和州政府采用代议制政府形式——但在美国, 直接民主的一些要素确实存在. 虽然不同州的居民投票选出代表并在州立法机构和国会代表他们定制法律, 但民众仍然可以在某些议题上直接投票.例如, 在州或地方选举期间, 全民公投或提议法案可能会被列入选票, 供公民直接投票，而不是将这件事交给州立法机构决定. 在新英格兰的城镇大会上, 所有居民允许讨论影响城镇的决策.(见图 1.5). 此类场合为公民参与提供了更多机会.
+在直接民主制中, 与代议制民主不同, 民众直接参与政府决策的制定. 例如, 在古雅典——最著名的直接民主实例——所有男性公民都被允许参加大会的会议. 在这里, 他们对所有提议的法律进行辩论, 并投票赞同或反对. 尽管联邦政府和各州政府都不是以直接民主的方式运作——因为宪法要求联邦政府和州政府采用代议制政府形式——但在美国, 直接民主的一些要素确实存在. 虽然不同州的居民投票选出代表并在州立法机构和国会代表他们定制法律, 但民众仍然可以在某些议题上直接投票.例如, 在州或地方选举期间, 全民公投或提议法案可能会被列入选票, 供公民直接投票, 而不是将这件事交给州立法机构决定. 在新英格兰的城镇大会上, 所有居民允许讨论影响城镇的决策.(见图 1.5). 此类场合为公民参与提供了更多机会.
 
 重点单词:
 direct democracy	直接民主
@@ -854,3 +854,36 @@ get involved in	参与、介入
 access points to government	接触政府、影响政府的渠道
 levels and branches	政府层级与权力分支
 engage the government	与政府互动、参与政府事务
+
+
+-----
+The foremost supporter of elite theory was C. Wright Mills. In his book, The Power Elite, Mills argued that government was controlled by a combination of business, military, and political elites. Most are highly educated, often graduating from prestigious universities (Figure 1.6). According to elite theory, the wealthy use their power to control the nation’s economy in such a way that those below them cannot advance economically. Their wealth allows the elite to secure for themselves important positions in politics. They then use this power to make decisions and allocate resources in ways that benefit them. Politicians do the bidding of the wealthy instead of attending to the needs of ordinary people, and order is maintained by force. Indeed, those who favor government by the elite believe the elite are better fit to govern and that average citizens are content to allow them to do so.
+
+翻译如下:
+
+精英理论最主要的支持者是C·赖特·米尔斯. 在其著作《权力精英》中, 米尔斯认为政府是由商界、军界和政界精英共同控制的. 他们中的大多数人受过高等教育, 通常毕业于名牌大学(见图 1.6). 根据精英理论, 以处于富人之下的人在经济上无法提升的方式, 富人利用他们的权力控制着国家的经济. 他们的财富使这些精英得以在政界为自己谋得要职. 随后, 他们利用这种权力, 以有利于自身的方式制定决策并分配资源. 政治人物服从富人的命令, 而不是关注普通民众的需求, 与此同时, 秩序依靠强制力量来维持. 事实上, 支持精英治国的人认为, 精英阶层更适合治理国家, 而普通公民也乐于交由他们来掌管.
+
+重点词汇:
+foremost	最重要的、首要的
+elite theory	精英理论
+The Power Elite	《权力精英》
+argue that	主张、认为
+a combination of	……的结合、联合
+business elites	商业精英
+military elites	军事精英
+political elites	政治精英
+highly educated	受过良好高等教育的
+prestigious universities	著名大学、声望很高的大学
+the wealthy	富人、富裕阶层
+advance economically	在经济上取得进步、实现经济地位上升
+secure positions	获得职位、谋取职位
+allocate resources	分配资源
+benefit them	使他们受益
+do the bidding of	听命于、按照……的意愿行事
+attend to the needs of	关注并满足……的需求
+ordinary people	普通民众
+maintain order	维持秩序
+by force	通过强制手段、依靠武力
+be fit to govern	适合治理国家
+be content to	满足于、乐于
+do so	这样做, 代替前面提到的动作
