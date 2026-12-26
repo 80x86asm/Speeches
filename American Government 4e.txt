@@ -958,3 +958,62 @@ public school	公立学校
 fund	提供资金；资助
 upward mobility	向上流动；社会阶层上升
 socioeconomic class	社会经济阶层
+
+
+-----
+Currently, about half of the members of Congress are millionaires. As of 2022, approximately 34 percent of U.S. House members and 33 percent of U.S. Senators sent their children to private schools. Overall, only 11 percent of the American population did so. Therefore, a Congress dominated by millionaires who send their children to private schools is more likely to believe that a flat tax is fair and that increased funding for public education is not a necessity. Their experience, however, does not reflect the experience of average Americans.
+
+翻译如下:
+
+目前, 美国国会议员中约有一半是百万富翁. 截至2022年, 大约34%的美国众议院议员和33%的美国参议院议员送他们的孩子到私立学校. 总体上, 仅为11%的美国民众这样做. 因此, 一个由将子女送入私立学校的百万富翁所主导的国会, 更有可能认为单一税率是公平的, 且增加公立教育经费并非必要之举. 然而, 他们的个人经历并不能反映普通美国民众的经历.
+
+重点词汇:
+currently	目前、当前
+members of Congress	国会议员
+millionaires	百万富翁
+as of 2022	截至2022年
+approximately	大约
+House members	众议院议员
+Senators	参议院议员
+private schools	私立学校
+overall	总体而言
+dominated by	由……主导、控制
+be more likely to	更有可能……
+flat tax	单一税率制、统一税率税
+fair	公平的
+increased funding	增加资金投入
+public education	公共教育、公立教育
+necessity	必要的事物、必需品
+reflect	反映
+average Americans	普通美国人
+
+
+-----
+Pluralist theory rejects this approach, arguing that although there are elite members of society they do not control government. Instead, pluralists argue, political power is distributed throughout society. Rather than resting in the hands of individuals, a variety of organized groups hold power, with some groups having more influence on certain issues than others. Thousands of interest groups exist in the United States. Approximately 70–90 percent of Americans report belonging to at least one group.
+
+翻译如下:
+
+多元主义理论反驳了这种方式, 认为尽管社会中存在精英成员, 但他们并不控制政府. 相反, 多元主义者主张政治权力分散在整个社会中. 权力并非掌握在少数个人手中, 而是各种有组织的团体掌握着权力, 其中一些团体在某些议题上的影响力比其他团体更大. 大约有70%至90%的美国人公布自己至少属于其中一个团体.
+
+重点词汇:
+pluralist theory	多元主义理论
+reject	拒绝接受、反对
+approach	观点、理论方法
+argue that	主张、认为
+elite members of society	社会精英阶层
+control government	控制政府
+instead	相反、取而代之
+political power	政治权力
+be distributed	被分配、分散
+throughout society	遍及整个社会
+rather than	而不是
+rest in the hands of	掌握在……手中
+a variety of	各种各样的
+organized groups	有组织的团体
+hold power	掌握权力
+have influence on	对……产生影响
+certain issues	某些特定议题
+interest groups	利益团体
+approximately	大约
+report doing something	表示自己做了某事
+belong to	属于、加入
