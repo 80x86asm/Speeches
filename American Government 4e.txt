@@ -1017,3 +1017,31 @@ interest groups	利益团体
 approximately	大约
 report doing something	表示自己做了某事
 belong to	属于、加入
+
+
+-----
+According to pluralist theory, people with shared interests will form groups in order to make their desires known to politicians. These groups include such entities as environmental advocates, unions, and organizations that represent the interests of various businesses. Because most people lack the inclination, time, or expertise necessary to decide political issues, these groups will speak for them. As groups compete with one another and find themselves in conflict regarding important issues, government policy begins to take shape. In this way, government policy is shaped from the bottom up and not from the top down, as we see in elitist theory. Robert Dahl, author of Who Governs?, was one of the first to advance the pluralist theory, and argued that politicians seeking an “electoral payoff” are attentive to the concerns of politically active citizens and, through them, become acquainted with the needs of ordinary people. They will attempt to give people what they want in exchange for their votes.
+
+翻译如下:
+
+根据多元主义理论, 拥有共同利益的人们会组建团体, 以便让政客了解他们的诉求. 这些团体包括环保倡导组织、工会以及代表各类商业利益的机构. 由于大多数人缺乏决定政治议题所需的意愿、时间或专业知识, 这些团体便会代他们发声. 随着各团体相互竞争, 并在重大议题上产生冲突, 政府政策开始成形. 通过这种方式, 政府政策是自下而上形成的, 而非像我们在精英主义理论中所看到的那样自上而下. 《谁统治?》的作者罗伯特·达尔是最早推进多元主义理论的学者之一, 他认为，寻求"选举回报"的政客会密切关注积极参与政治的公民所关心的事情，并通过他们了解普通民众的需求. 他们会试图满足民众的愿望, 以此换取他们的选票.
+
+重点单词:
+pluralist	多元主义的	承认社会中存在不同利益群体
+theory	理论	对政治现象的解释框架
+shared	共同的、共享的	多个人拥有相同的利益
+interest	利益、利害关系	此处指政治或经济利益
+inclination	意愿、倾向	做某件事情的内在意愿
+expertise	专业知识、专长	在某一领域具备的专业能力
+entity	实体、组织	此处指具有一定组织形式的团体
+advocate	倡导者、支持者	为某种理念或权益发声的人
+union	工会	代表劳动者利益的组织
+compete	竞争	不同团体争取政治影响力
+conflict	冲突、争议	不同利益团体之间的利益矛盾
+elitist	精英主义的	强调社会精英对政治决策的影响
+advance	提出、倡导	在学术讨论中提出一种理论
+electoral	选举的	与选举或选票有关
+payoff	回报、收益	此处指政治家从选民支持中获得的回报
+attentive	留意的、关注的	密切注意某些人的需求或意见
+concern	关切、关注的问题	公民希望政治家处理的议题
+politically active	积极参与政治的	主动参与政治活动的
