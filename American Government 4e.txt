@@ -1045,3 +1045,67 @@ payoff	回报、收益	此处指政治家从选民支持中获得的回报
 attentive	留意的、关注的	密切注意某些人的需求或意见
 concern	关切、关注的问题	公民希望政治家处理的议题
 politically active	积极参与政治的	主动参与政治活动的
+
+
+-----
+THE TRADEOFFS PERSPECTIVE
+Although elitists and pluralists present political influence as a tug-of-war with people at opposite ends of a rope trying to gain control of government, in reality government action and public policy are influenced by an ongoing series of tradeoffs or compromises. For instance, an action that will meet the needs of large numbers of people may not be favored by the elite members of society. Giving the elite what they want may interfere with plans to help the poor. As pluralists argue, public policy is created as a result of competition among groups. In the end, the interests of both the elite and the people likely influence government action, and compromises will often attempt to please them both.
+
+翻译如下:
+
+尽管精英主义者和多元主义者将政治影响力描述为一场拔河比赛——人们站在绳子的两端试图争夺对政府的控制权, 现实中, 政府行为和公共政策受到一系列持续的权衡或妥协的影响. 例如, 一项能够满足广大民众需求的举措可能并不受社会精英阶层的青睐. 满足精英阶层的诉求, 又可能会妨碍帮助穷人的计划. 归根结底, 精英阶层和普通民众的利益都可能影响政府行为, 而妥协将时常会试图讨好双方.
+
+重点词汇:
+elitists	精英主义者
+pluralists	多元主义者
+political influence	政治影响力
+tug-of-war	拔河比赛、拉锯战
+at opposite ends of a rope	位于绳子的两端
+gain control of government	获得对政府的控制权
+in reality	实际上
+government action	政府行为
+public policy	公共政策
+ongoing	持续进行的
+tradeoffs	权衡取舍、利益权衡
+compromises	妥协、折中
+for instance	例如
+meet the needs of	满足……的需求
+large numbers of people	大量民众
+be favored by	受到……支持
+elite members of society	社会精英阶层
+interfere with	妨碍、干扰
+as a result of	由于……、作为……的结果
+competition among groups	群体之间的竞争
+in the end	最终、归根结底
+attempt to	试图……
+please them both	同时满足双方
+
+
+-----
+Since the framing of the U.S. Constitution, tradeoffs have been made between those who favor the supremacy of the central government and those who believe that state governments should be more powerful. With the rapid spread of COVID-19 in 2020, should the national government have been able to mandate state and local actions on masks and social distancing in order to protect the public? Or, was the approach that played out, with state and local control of these measures, the way to go? Should those who control the Federal Bureau of Investigation (FBI) and the National Security Agency (NSA) be allowed to eavesdrop on phone conversations of Americans and read their email? Should groups like the American Civil Liberties Union (ACLU), which protect all citizens’ rights to freedom of speech, be able to prevent this?
+
+翻译如下:
+
+自《美国宪法》制定以来, 主张中央政府至上的一方与认为州政府应拥有更大权力的一方之间存在着权衡与妥协. 随着2020年新冠肺炎疫情的迅速蔓延, 为了保护公众, 国家政府是否应该有权命令州及地方采取佩戴口罩和保持社交距离的措施? 又或者, 实际采取的做法——由州政府和地方政府自行控制这些措施——才是正确的方式? 负责管理联邦调查局和国家安全局的机构或人员, 是否应该被允许窃听美国人的电话交谈, 并阅读他们的电子邮件? 而像美国公民自由联盟这样致力于保护所有公民言论自由权利的组织，又是否应该有能力阻止此类行为？而像美国公民自由联盟这样致力于保护所有公民言论自由权利的组织, 又是否应该有能力阻止此类行为?
+
+重点单词:
+framing	制定、构建	制定美国宪法的过程
+tradeoff	权衡、取舍	在两种不同利益或目标之间作出选择
+favor	支持、赞成	支持中央政府拥有更大权力
+supremacy	至高地位、最高权力	中央政府拥有最高权威
+central government	中央政府	相对于州政府而言的联邦层级政府
+rapid	迅速的	COVID-19 快速传播
+spread	传播、扩散	疾病的传播
+national government	国家政府、国家层级政府	此处指美国联邦政府
+mandate	强制要求、下达命令	要求州和地方政府执行某些措施
+local	地方的	州以下的地方政府
+social distancing	社交距离	通过保持人与人之间的距离减少疾病传播
+approach	方法、方式	处理某个问题的方式
+play out	逐渐发展、实际发生	某种政策或事件最终呈现出的实际情况
+control	控制、管理	掌握某项措施的决定权
+Federal Bureau of Investigation	联邦调查局	FBI，美国联邦执法和调查机构
+National Security Agency	国家安全局	NSA，美国负责信号情报和信息安全等工作的机构
+eavesdrop	窃听、偷听	未经当事人同意监听谈话
+conversation	谈话、交谈	此处指电话交谈
+civil liberties	公民自由	公民享有的基本自由和权利
+prevent	阻止、防止	阻止政府进行某种行为
