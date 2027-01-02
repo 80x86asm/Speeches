@@ -1144,3 +1144,41 @@ buffer zone	缓冲区、隔离区
 persuade somebody to do something	说服某人做某事
 procedure	医疗程序、手术
 strike down a law	宣告法律违宪并使其失效
+
+
+-----
+Tradeoffs also occur as a result of conflict between groups representing the competing interests of citizens. Many Americans believe that the U.S. must become less dependent on foreign sources of energy. Many also would like people to have access to inexpensive sources of energy. Such people are likely to support fracking: the process of hydraulic fracturing that gives drilling companies access to natural gas trapped between layers of shale underground. Fracking produces abundant, inexpensive natural gas, a great benefit to people who live in parts of the country where it is expensive to heat homes during the winter. Fracking also creates jobs. At the same time, many scholars argue that fracking can result in the contamination of drinking water, air pollution, and increased risk of earthquakes. One study has even linked fracking to cancer. Thus, those who want to provide jobs and inexpensive natural gas are in conflict with those who wish to protect the natural environment and human health (Figure 1.7). Both sides are well intentioned, but they disagree over what is best for people.
+
+翻译如下:
+
+权衡也会因代表公民相互竞争利益的群体之间的冲突而产生. 许多美国人认为美国必须减少对外国能源供应的依赖. 许多人也希望民众能够获得廉价的能源. 这类人群很可能会支持"液体压裂"——一种让钻探公司能够开采封存在地下页岩层之间天然气的水力压裂工艺流程. 液体压裂法能生产出丰富且廉价的天然气, 对居住在国内冬季住宅供暖费用高昂地区的居民来说是一个福利. 液体压裂法还能创造就业岗位. 与此同时, 许多学者认为液体压裂法可能导致饮用水污染, 空气污染, 并增加地震的风险. 甚至有一项研究将液体压裂法与癌症联系起来. 因此, 那些希望提供就业岗位和廉价天然气的人, 与那些希望保护自然环境和人类健康的人之间产生了冲突(见图 1.7). 双方都是善意的, 但他们在"什么才是对民众最好的"存在分歧.
+
+重点词汇:
+tradeoffs	权衡取舍、利益权衡
+occur	发生、出现
+as a result of	由于……、作为……的结果
+conflict between groups	群体之间的冲突
+competing interests	相互竞争的利益诉求
+represent	代表
+be dependent on	依赖于……
+foreign sources of energy	外国能源来源
+have access to	能够获得、使用
+inexpensive	价格低廉的
+fracking	水力压裂技术
+hydraulic fracturing	水力压裂
+drilling companies	钻探公司
+natural gas	天然气
+shale	页岩
+underground	地下的、在地下
+abundant	丰富的、大量的
+heat homes	为住宅供暖
+create jobs	创造就业机会
+contamination	污染
+air pollution	空气污染
+risk of earthquakes	地震风险
+link A to B	将A与B联系起来
+be in conflict with	与……发生冲突
+natural environment	自然环境
+human health	人类健康
+well intentioned	出于善意的、动机良好的
+disagree over	在……问题上存在分歧
