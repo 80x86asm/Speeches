@@ -1109,3 +1109,38 @@ eavesdrop	窃听、偷听	未经当事人同意监听谈话
 conversation	谈话、交谈	此处指电话交谈
 civil liberties	公民自由	公民享有的基本自由和权利
 prevent	阻止、防止	阻止政府进行某种行为
+
+
+-----
+Many of the tradeoffs made by government are about freedom of speech. The First Amendment of the Constitution gives Americans the right to express their opinions on matters of concern to them; the federal government cannot interfere with this right. Because of the Fourteenth Amendment, state governments must protect this right also. At the same time, neither the federal government nor state governments can allow someone’s right to free expression to interfere with someone else’s ability to exercise their own rights. For example, in the United States, people often protest outside facilities that provide abortions. In 2007, the state of Massachusetts enacted a law that required protestors to stand thirty-five feet away from clinic entrances. The intention was to prevent women seeking abortions from being harassed or threatened with violence. Groups favoring the protection of women’s reproductive rights supported the law. Groups opposed to abortion argued that the buffer zone prevented them from speaking to women to try to persuade them not to have the procedure done. In 2014, in the case of McCullen v. Coakley, the U.S. Supreme Court struck down the law that created a buffer zone between protestors and clinic entrances.
+
+翻译如下:
+
+政府做出的许多权衡都与言论自由有关. 美宪法第一修正案赋予美国公民就自己关心的问题表达意见的权利, 联邦政府不得干涉这一权利. 根据第十四修正案, 州政府也必须保护这一权利. 与此同时, 无论是联邦政府还是州政府, 都不能允许某人的自由表达权妨碍他人行使自身权利的能力. 例如, 在美国, 人们经常在提供堕胎服务的机构外进行抗议. 2007年, 马萨诸塞州颁布了一项法律, 要求抗议者站在距离诊所入口35英尺以外的地方. 这项法律的目的是防止寻求人工流产服务的女性受到骚扰或暴力威胁. 主张保护女性生育权的团体支持该法律. 反对堕胎的团体则认为, 这一缓冲区阻碍了他们与这些女性交谈并尝试劝说她们放弃堕胎手术. 2014年, 在"麦卡伦诉科克利案"中, 美国最高法院推翻了这项在抗议者与诊所入口之间设立缓冲区的法律.
+
+重点词汇:
+tradeoffs	权衡取舍、利益权衡
+freedom of speech	言论自由
+First Amendment	宪法第一修正案
+Fourteenth Amendment	宪法第十四修正案
+Constitution	宪法
+express opinions	表达意见
+matters of concern	关心的问题、关注的事项
+federal government	联邦政府
+state governments	州政府
+interfere with	干涉、妨碍
+free expression	自由表达
+exercise one's rights	行使某人的权利
+protest	抗议、示威
+abortion	人工流产、堕胎
+enact a law	颁布法律
+protestors	抗议者
+clinic entrances	诊所入口
+intention	目的、意图
+harassment	骚扰
+threaten with violence	以暴力相威胁
+reproductive rights	生育权利、生育自主权
+buffer zone	缓冲区、隔离区
+persuade somebody to do something	说服某人做某事
+procedure	医疗程序、手术
+strike down a law	宣告法律违宪并使其失效
